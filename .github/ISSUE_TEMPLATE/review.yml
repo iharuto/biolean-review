@@ -1,0 +1,72 @@
+name: Review a biological claim
+description: Record an independent review of an exact claim revision.
+title: "[Review] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submitting from the site's review panel fills in the claim ID and revision.
+        Assess mathematical proofs and biological applicability separately. Use uncertain when you cannot judge a dimension and not_applicable when it does not apply.
+        This is a public submission attributed to your GitHub account. Submit original review text under CC BY 4.0, as described in CONTRIBUTING.md.
+  - type: dropdown
+    id: review-schema
+    attributes:
+      label: Review schema
+      options:
+        - biolean-review:v1
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: claim-id
+    attributes:
+      label: Claim ID
+      placeholder: NEU-036
+    validations:
+      required: true
+  - type: input
+    id: claim-digest
+    attributes:
+      label: Claim revision SHA-256
+      description: The 64-character claim_digest in the review JSON exported from the site, or the claim's digest in data.json.
+    validations:
+      required: true
+  - type: dropdown
+    id: semantic-fidelity
+    attributes:
+      label: Semantic fidelity
+      description: Does the natural-language claim correspond to its Lean definitions and proposition?
+      options: ["yes", "no", "uncertain", "not_applicable"]
+    validations:
+      required: true
+  - type: dropdown
+    id: assumptions-complete
+    attributes:
+      label: Assumptions complete
+      description: Are the necessary assumptions and conditions of application stated?
+      options: ["yes", "no", "uncertain", "not_applicable"]
+    validations:
+      required: true
+  - type: dropdown
+    id: source-support
+    attributes:
+      label: Source support
+      description: Does the source support the claim within its stated role and scope?
+      options: ["yes", "no", "uncertain", "not_applicable"]
+    validations:
+      required: true
+  - type: dropdown
+    id: biological-scope
+    attributes:
+      label: Biological scope
+      description: Are the biological applicability and limitations described appropriately?
+      options: ["yes", "no", "uncertain", "not_applicable"]
+    validations:
+      required: true
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: Reasoning and proposed changes
+      description: Explain your assessment, missing conditions, or proposed corrections in up to 8,000 characters. Avoid reproducing long source passages.
+    validations:
+      required: true

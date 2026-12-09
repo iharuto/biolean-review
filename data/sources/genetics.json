@@ -1,0 +1,164 @@
+[
+  {
+    "id": "GEN-S01",
+    "title": "Watson & Crick (1953). Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+    "url": "https://www.nature.com/articles/171737a0",
+    "year": 1953,
+    "kind": "model_reference",
+    "accessed": "2026-12-09",
+    "notes": "The specific-pairing and opposite-chain-direction model was inspected in the primary PDF at https://inters.org/files/watsoncrick1953.pdf. The sequence algorithms are abstractions developed for this project."
+  },
+  {
+    "id": "GEN-S02",
+    "title": "NCBI. The Genetic Codes",
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+    "year": 2024,
+    "kind": "official_database",
+    "accessed": "2026-12-09",
+    "notes": "The page displays an update date of 2024-09-23. The model uses the AAs rows of tables 1 and 2. Database assignments are distinguished from translation mechanisms."
+  },
+  {
+    "id": "GEN-S03",
+    "title": "Mendel (1866). Experiments in Plant Hybridization",
+    "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/e08_mend/mendel.htm",
+    "year": 1866,
+    "kind": "model_reference",
+    "accessed": "2026-12-09",
+    "notes": "A publicly available English translation of the original paper. The formalization reconstructs ideal models of equal segregation, independent assortment, and dominance."
+  },
+  {
+    "id": "GEN-S04",
+    "title": "NHGRI. Point Mutation",
+    "url": "https://www.genome.gov/genetics-glossary/Point-Mutation",
+    "year": 2026,
+    "kind": "official_database",
+    "accessed": "2026-12-09",
+    "notes": "The Definition section was inspected. The model covers substitution only and excludes single-base insertions or deletions that may also be classified as point mutations. The year denotes the version available at access."
+  },
+  {
+    "id": "GEN-S05",
+    "title": "Hamming (1950). Error Detecting and Error Correcting Codes",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1950.tb00463.x",
+    "year": 1950,
+    "kind": "model_reference",
+    "accessed": "2026-12-09",
+    "notes": "The publisher bibliography and a public transcription of Section 5 were inspected. Application to the four-letter DNA alphabet and counting unmatched suffix bases are extensions in this implementation."
+  },
+  {
+    "id": "GEN-S06",
+    "title": "NHGRI. Transcription",
+    "url": "https://www.genome.gov/genetics-glossary/Transcription",
+    "year": 2026,
+    "kind": "official_database",
+    "accessed": "2026-12-09",
+    "notes": "The Definition section was inspected. The simple coding-strand DNA/RNA alphabet map is a limited abstraction of transcription."
+  },
+  {
+    "id": "GEN-S07",
+    "title": "NHGRI. Codon",
+    "url": "https://www.genome.gov/genetics-glossary/Codon",
+    "year": 2026,
+    "kind": "official_database",
+    "accessed": "2026-12-09",
+    "notes": "The Definition section provides the three-base codon convention. The modular-arithmetic theorem is an independent derivation."
+  },
+  {
+    "id": "GEN-S08",
+    "title": "Meselson & Stahl (1958). The Replication of DNA in Escherichia coli",
+    "url": "https://doi.org/10.1073/pnas.44.7.671",
+    "year": 1958,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "Figure 4 was inspected in the primary PDF at https://www.phys.ens.psl.eu/~hakim/BIBLIOM2ICFPCOURS/meselsonstahl1958pnas.pdf."
+  },
+  {
+    "id": "GEN-S09",
+    "title": "Hershey & Chase (1952). Independent functions of viral protein and nucleic acid in growth of bacteriophage",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12981234/",
+    "year": 1952,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "Point 4 of the primary abstract was inspected. The claim concerns release of labels in the T2 bacteriophage experiment."
+  },
+  {
+    "id": "GEN-S10",
+    "title": "McCarty & Avery (1946). Studies on the chemical nature of the substance inducing transformation of pneumococcal types. II. Effect of desoxyribonuclease on the biological activity of the transforming substance",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2135575/",
+    "year": 1946,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary abstract was retrieved through search and inspected. Direct access to the PMC page was restricted."
+  },
+  {
+    "id": "GEN-S11",
+    "title": "Avery, MacLeod & McCarty (1944). Studies on the chemical nature of the substance inducing transformation of pneumococcal types",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/",
+    "year": 1944,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The enzyme-treatment passage on original page 146 was retrieved through search from https://njc.rockefeller.edu/pdf4/Class3-AveryMacLeodMcCarty1944.pdf."
+  },
+  {
+    "id": "GEN-S12",
+    "title": "Nirenberg & Matthaei (1961). The dependence of cell-free protein synthesis in E. coli upon naturally occurring or synthetic polyribonucleotides",
+    "url": "https://doi.org/10.1073/pnas.47.10.1588",
+    "year": 1961,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "Tables 6–8 were inspected in the primary PDF at https://njc.rockefeller.edu/pdf3/NirenbergMatthaeiPNAS1961.pdf."
+  },
+  {
+    "id": "GEN-S13",
+    "title": "Fire et al. (1998). Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans",
+    "url": "https://www.nature.com/articles/35888",
+    "year": 1998,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary PDF at https://cdn.serc.carleton.edu/files/curenet/institutes/ccri/examples/1998_fire...mello_rnai_c._elegans.pdf was inspected."
+  },
+  {
+    "id": "GEN-S14",
+    "title": "Jinek et al. (2012). A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity",
+    "url": "https://doi.org/10.1126/science.1225829",
+    "year": 2012,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary PDF at https://computingbiology.github.io/docs/jinek2012.pdf was inspected. The claims concern cleavage with dual RNA in Figure 1 and the longer chimeric RNA in Figure 5."
+  },
+  {
+    "id": "GEN-S15",
+    "title": "Cong et al. (2013). Multiplex genome engineering using CRISPR/Cas systems",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3795411/",
+    "year": 2013,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The 293FT/EMX1 experiments and Figure 1D–E were inspected in the author manuscript at https://stacks.cdc.gov/view/cdc/29753/cdc_29753_DS1.pdf."
+  },
+  {
+    "id": "GEN-S16",
+    "title": "Komor et al. (2016). Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage",
+    "url": "https://www.nature.com/articles/nature17946",
+    "year": 2016,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary PDF at https://innovativegenomics.org/wp-content/uploads/2024/08/Komor-2016.pdf was inspected."
+  },
+  {
+    "id": "GEN-S17",
+    "title": "Gaudelli et al. (2017). Programmable base editing of A•T to G•C in genomic DNA without DNA cleavage",
+    "url": "https://www.nature.com/articles/nature24644",
+    "year": 2017,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary abstract and figure captions on the publisher page were retrieved through search and inspected. The page notes a correction."
+  },
+  {
+    "id": "GEN-S18",
+    "title": "Anzalone et al. (2019). Search-and-replace genome editing without double-strand breaks or donor DNA",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/",
+    "year": 2019,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary abstract was retrieved through search and inspected via PubMed at https://pubmed.ncbi.nlm.nih.gov/31634902/."
+  }
+]

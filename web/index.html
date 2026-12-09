@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A corpus of biological model theorems and empirical claim specifications in Lean, with source references and community annotations.">
+  <meta name="color-scheme" content="light">
+  <title>BioLean Review</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="BioLean Review home">BioLean Review <span class="version-label">v0.1</span></a>
+    <nav aria-label="Main navigation"><button class="textbutton" id="about-button">About</button><button id="guide-button" class="textbutton">Review guide</button><a id="repo-link" class="outlinebutton" target="_blank" rel="noopener noreferrer" hidden>GitHub</a><span id="connection-status" class="connection"></span></nav>
+  </header>
+  <main id="main">
+    <section class="corpus-heading" aria-labelledby="page-title"><div><h1 id="page-title">Corpus</h1><p>Biological model theorems and empirical claim specifications in Lean 4.</p></div><button id="download-corpus" class="secondarybutton">Download corpus JSON</button></section>
+    <section class="stats" aria-label="Corpus statistics"><div><strong id="stat-total">—</strong><span>Records</span></div><div><strong id="stat-proved">—</strong><span>Verified model theorems</span></div><div><strong id="stat-empirical">—</strong><span>Empirical specifications</span></div><div><strong id="stat-reviewed">—</strong><span>Records with human reviews</span></div></section>
+    <p class="scope-note">The initial corpus is AI-assisted. Lean checks formal statements and proofs; source fidelity and biological applicability require human review.</p>
+    <section class="workspace" aria-label="Browse and review claims">
+      <aside class="catalog" aria-label="Claim catalog">
+        <div class="catalog-heading"><h2>Records</h2><span id="result-count" aria-live="polite">Loading</span></div>
+        <label class="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><input id="search" type="search" placeholder="Search keywords or ID" aria-label="Search keywords or ID" autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters"><label><span>Domain</span><select id="domain"><option value="">All domains</option><option value="genetics">Genetics</option><option value="population">Population &amp; reactions</option><option value="neuroscience">Neuroscience</option></select></label><label><span>Type</span><select id="kind"><option value="">All types</option><option value="model_theorem">Model theorem</option><option value="empirical_claim">Empirical specification</option></select></label></div>
+        <div class="review-filter"><label for="review-filter">Review</label><select id="review-filter"><option value="">All records</option><option value="unreviewed">Not reviewed</option><option value="has_reviews">Has reviews</option><option value="draft">My drafts</option></select><button id="reset-filters" class="textbutton">Reset</button></div>
+        <div id="claim-list" class="claim-list" aria-label="Search results"><div class="loading">Loading corpus…</div></div>
+      </aside>
+      <article id="detail" class="detail" aria-label="Selected claim" tabindex="-1"><div class="empty">Loading…</div></article>
+    </section>
+  </main>
+  <footer><div><strong>BioLean Review</strong><p>Code: MIT · Corpus: CC BY 4.0</p></div><div class="footer-right"><span id="build-info"></span><a class="textbutton" href="./biolean-review-source.zip" download>Download source</a><button id="export-drafts" class="textbutton">Export drafts</button><button id="import-drafts-button" class="textbutton">Import drafts</button><input id="import-drafts" type="file" accept=".json,application/json" hidden></div></footer>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="about-dialog"><div class="dialog-head"><h2>BioLean Review</h2><button id="close-dialog" class="closebutton" aria-label="Close dialog">×</button></div><div id="about-content"></div></dialog>
+</body>
+</html>

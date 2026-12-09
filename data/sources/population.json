@@ -1,0 +1,92 @@
+[
+  {
+    "id": "POP-S01",
+    "title": "A Contribution to the Mathematical Theory of Epidemics",
+    "url": "https://pdodds.w3.uvm.edu/research/papers/others/1927/kermack1927a.pdf",
+    "year": 1927,
+    "kind": "model_reference",
+    "accessed": "2026-12-09",
+    "notes": "The original paper, p. 701, was inspected as a scanned page. It provides background for SIR compartments and a closed population. This corpus defines a discrete event-count model; it does not fully formalize the original integral or differential equations."
+  },
+  {
+    "id": "POP-S02",
+    "title": "Exact Stochastic Simulation of Coupled Chemical Reactions",
+    "url": "https://www.cl.cam.ac.uk/teaching/2223/Bioinfo/papers/DanielGillespie1.pdf",
+    "year": 1977,
+    "kind": "model_reference",
+    "accessed": "2026-12-09",
+    "notes": "Sections II–III of the original paper were inspected for the representation of molecule-count updates by reaction events. Conservation laws for the small reaction systems are derived in this project. The Gillespie algorithm itself is not verified."
+  },
+  {
+    "id": "POP-S03",
+    "title": "U.S. Census Bureau: National Terms and Definitions",
+    "url": "https://www.census.gov/programs-surveys/popest/about/glossary/national.html",
+    "year": 2021,
+    "kind": "official_database",
+    "accessed": "2026-12-09",
+    "notes": "The official definitions of Components of Population Change and Natural Increase were inspected. No observed population data are included; the definitions motivate bookkeeping for births, deaths and migration."
+  },
+  {
+    "id": "POP-S04",
+    "title": "Long-Term Experimental Evolution in Escherichia coli. I. Adaptation and Divergence During 2,000 Generations",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/285289",
+    "year": 1991,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary-paper abstract was inspected. Figures and tables have not been reanalyzed."
+  },
+  {
+    "id": "POP-S05",
+    "title": "Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2430337/",
+    "year": 2008,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary-paper abstract and public full-text record were inspected. Experimental data have not been instantiated as Lean values."
+  },
+  {
+    "id": "POP-S06",
+    "title": "Stochastic gene expression in a single cell",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12183631/",
+    "year": 2002,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary-paper abstract was inspected. Reproducing the intrinsic/extrinsic noise measurement model and quantitative values remains future work."
+  },
+  {
+    "id": "POP-S07",
+    "title": "Bacterial persistence as a phenotypic switch",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15308767/",
+    "year": 2004,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The primary-paper abstract was inspected. A detailed review by strain and antibiotic has not been performed."
+  },
+  {
+    "id": "POP-S08",
+    "title": "Food Web Complexity and Species Diversity",
+    "url": "https://faculty.fiu.edu/~trexlerj/Advanced_Ecology/Paine_1966.pdf",
+    "year": 1966,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "Page 67 of the original paper was inspected as a scanned page. The claims concern changes in the removal plot and do not assert a general law for ecosystems."
+  },
+  {
+    "id": "POP-S09",
+    "title": "Experimental studies on predation: Dispersion factors and predator-prey oscillations",
+    "url": "https://my.ucanr.edu/repository/view.cfm?article=152469",
+    "year": 1958,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The original publication record and abstract hosted by the University of California ANR publisher were inspected. A complete table of experimental conditions has not been extracted."
+  },
+  {
+    "id": "POP-S10",
+    "title": "Resource Competition between Plankton Algae: An Experimental and Theoretical Approach",
+    "url": "https://hahana.soest.hawaii.edu/cmoreserver/summercourse/2015/documents/Follows_05-30/Tilman-1977.pdf",
+    "year": 1977,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "Pages 338 and 342–343 of the original paper were inspected as scanned pages. For POP-031–035, this source provides resource-limitation motivation only; it is not the source of the min-based capped-recruitment model."
+  }
+]

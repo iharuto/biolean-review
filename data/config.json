@@ -1,0 +1,10 @@
+{
+  "name": "BioLean Review",
+  "repository": "iharuto/biolean-review",
+  "default_branch": "main",
+  "description": "Biological model theorems and empirical claim specifications in Lean 4.",
+  "license_code": "MIT",
+  "license_data": "CC-BY-4.0",
+  "corpus_version": "0.1.0",
+  "generated_by": "AI-assisted initial corpus; no independent human review yet"
+}

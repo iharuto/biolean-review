@@ -1,0 +1,1535 @@
+[
+  {
+    "id": "NEU-001",
+    "title": "Associativity of serial sign composition",
+    "statement": "For a serial path represented only by excitatory or inhibitory signs, composing three signs gives the same result under either parenthesization.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.combine_associative",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Signs have two values, excitatory and inhibitory. Connections form a single serial path."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The proof checks all eight sign triples to establish that parenthesization does not change the result.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-002",
+    "title": "Composed signs and successive binary transformations",
+    "statement": "Applying a composed sign to a binary signal gives the same result as applying the two signs successively.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.signal_composition",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "An excitatory connection is the identity transformation; an inhibitory connection is Boolean negation."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The result connects path-sign composition with the corresponding binary signal transformations.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-003",
+    "title": "Composite sign of concatenated paths",
+    "statement": "The sign of a concatenated path equals the composition of the two component path signs.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.concatenated_path",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "A path is a finite list that does not represent branching, weights or delays."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "Induction establishes the result for paths of arbitrary finite length.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-004",
+    "title": "Two inhibitory inversions restore a binary input",
+    "statement": "In the serial binary model where inhibition is negation, two inhibitory inversions restore the input.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.double_inhibition",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Each inhibitory connection performs a complete binary inversion."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "This is a minimal binary model of disinhibition. It does not predict the effect of an intervention in a biological circuit.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-005",
+    "title": "An excitatory identity relay preserves binary output",
+    "statement": "Adding an excitatory identity relay at the beginning of a path preserves its binary output.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.excitatory_relay",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The excitatory relay has unit gain, and delays are not represented."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The theorem establishes an invariant of the model when a single identity relay is inserted.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-006",
+    "title": "An added inhibitory relay negates binary output",
+    "statement": "Adding one inhibitory relay at the beginning of a signed path negates its binary output.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.inhibitory_relay",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Each relay performs only the identity transformation or Boolean negation."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The result relates the path output to the effect of an additional inhibitory relay.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-007",
+    "title": "A duplicated sign sequence has positive composite sign",
+    "statement": "Concatenating the same sign sequence with itself gives an excitatory composite sign.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.duplicated_path_positive",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The abstract model permits concatenating a sign sequence with a copy of itself."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The inhibitory inversions in two copies cancel in the sign algebra. The model does not assert that such a path can be physically constructed.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-008",
+    "title": "Inserting an inhibitory relay pair preserves path sign",
+    "statement": "Inserting two inhibitory relays between any two component paths preserves the composite path sign.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.inserted_inhibitory_pair",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Only sign sequences are compared; changes in timing or strength caused by insertion are excluded."
+    ],
+    "limitations": [
+      "This is an algebra of path signs. It does not establish net causal effects when branching, connection strength, state dependence or feedback are taken into account."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The proof establishes preservation of path sign under a local relay substitution.",
+    "tags": [
+      "signed circuits",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-009",
+    "title": "Firing is monotone in excitatory input",
+    "statement": "At fixed inhibition and threshold, increasing excitation preserves an existing firing response.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.excitation_monotone",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Firing is defined by threshold <= excitation - inhibition."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "This order property follows from comparing inputs represented in integer units.",
+    "tags": [
+      "threshold models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-010",
+    "title": "Reducing inhibition preserves firing",
+    "statement": "At fixed excitation and threshold, reducing inhibition preserves an existing firing response.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.inhibition_monotone",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The input effect is represented by the linear difference between excitation and inhibition."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The implication follows from the order of inhibitory inputs and the threshold inequality. Rebound firing is not represented.",
+    "tags": [
+      "threshold models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-011",
+    "title": "Lowering the threshold preserves firing",
+    "statement": "For unchanged excitatory and inhibitory inputs, firing at a higher threshold implies firing at a lower threshold.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.threshold_monotone",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The model uses a single static threshold and contains no adaptation process."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The ordering of thresholds determines the implication between the corresponding firing conditions.",
+    "tags": [
+      "threshold models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-012",
+    "title": "A common input offset preserves the firing decision",
+    "statement": "Adding the same amount to excitation and inhibition leaves the firing decision based on their difference unchanged.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.common_input_offset",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Excitatory and inhibitory inputs are integers expressed in the same model units."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "This symmetry is specific to a model that depends only on the difference between excitation and inhibition.",
+    "tags": [
+      "threshold models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-013",
+    "title": "Balanced inputs cannot reach a positive threshold",
+    "statement": "In this threshold model, equal excitatory and inhibitory inputs cannot produce firing when the threshold is positive.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.balanced_inputs_silent",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Background current and noise are excluded. The threshold is greater than 0."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The input difference is 0, so it cannot reach a strictly positive threshold.",
+    "tags": [
+      "threshold models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-014",
+    "title": "A threshold implementation of two-input AND",
+    "statement": "Two binary inputs with unit weights and a threshold of 2 implement AND.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.conjunction_neuron",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "There are two binary inputs with equal unit weights."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The proof verifies the AND truth table for all four input pairs.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-015",
+    "title": "A threshold implementation of two-input OR",
+    "statement": "Two binary inputs with unit weights and a threshold of 1 implement OR.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.disjunction_neuron",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "There are two binary inputs with equal unit weights."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "Changing the threshold on the same two binary inputs gives the OR truth table.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-016",
+    "title": "An inhibitory veto suppresses the gate output",
+    "statement": "When the inhibitory veto is active, the gate output is false regardless of the excitatory input.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.inhibitory_veto",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The gate is defined as excitation present AND inhibition absent."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "This is a consequence of the inhibitory-veto definition, which does not represent all actions of GABA.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-017",
+    "title": "Combining serial inhibitory veto gates",
+    "statement": "Applying two veto gates in series is equivalent to applying one gate with the OR of their inhibitory inputs.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.serial_veto",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Both stages operate on binary signals at the same modeled instant."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The serial circuit and the combined circuit have the same truth table.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-018",
+    "title": "A shared inhibitory veto distributes across branches",
+    "statement": "Applying a shared veto after taking the OR of two excitatory inputs gives the same output as applying the veto to each input before taking their OR.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.shared_inhibition_branches",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Inhibition is a complete veto applied identically to both branches."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The result establishes equivalence between two circuit expressions with a common inhibitory input.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-019",
+    "title": "XOR from OR excitation and AND inhibition",
+    "statement": "OR excitation combined with AND inhibition produces an output exactly when the two binary inputs differ.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.exclusive_response",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The circuit combines OR, AND and inhibitory veto gates."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The combined gates construct a binary exclusive response.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-020",
+    "title": "A threshold above input capacity prevents firing",
+    "statement": "With only two binary inputs of unit weight, a threshold greater than 2 prevents firing.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.threshold_above_capacity",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Only the two specified inputs are summed; there is no additional background input."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The upper bound on summed input establishes the absence of firing.",
+    "tags": [
+      "logic neurons",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-021",
+    "title": "Additivity of spike counts across adjacent intervals",
+    "statement": "The spike count of two concatenated, nonoverlapping binary-bin intervals equals the sum of their individual spike counts.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.spike_count_append",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Each Bool bin represents at most one spike."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The result establishes that spike counting is consistent with splitting a recording into intervals.",
+    "tags": [
+      "spike counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-022",
+    "title": "Spike count is bounded by the number of bins",
+    "statement": "For a binary train recording at most one spike per bin, total spike count is at most the number of bins.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.spike_count_bound",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Multiple spikes within a single bin are not represented."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "Induction over finite lists proves the bound on spike count.",
+    "tags": [
+      "spike counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-023",
+    "title": "Zero spike count for a silent train of any length",
+    "statement": "A train of any finite length with no spikes in any bin has a spike count of 0.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.silent_train",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Every recorded bin is false."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The theorem checks the count for a silent control sequence of arbitrary finite length.",
+    "tags": [
+      "spike counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-024",
+    "title": "Spike and non-spike bins partition a recording",
+    "statement": "The numbers of spike bins and non-spike bins sum to the total number of recorded bins.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.complemented_spike_bins",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Every bin has a binary classification, and no bins are missing."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "Counting the complemented train shows that the two bin classes cover the entire recording.",
+    "tags": [
+      "spike counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-025",
+    "title": "Reversing bin order preserves spike count",
+    "statement": "Reversing the order of a binary spike train preserves its total spike count.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.reversed_spike_count",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Only bin order is reversed; no observations are added or removed."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "Total spike count alone cannot distinguish a sequence from its time reversal.",
+    "tags": [
+      "spike counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-026",
+    "title": "A one-bin refractory period prevents adjacent spikes",
+    "statement": "An update that blocks the bin immediately after a spike prevents firing in both bins of an adjacent pair.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.no_consecutive_spikes",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Readiness for the next bin is the negation of whether the current bin emitted a spike."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The refractory constraint is established for any readiness state and any two successive binary inputs.",
+    "tags": [
+      "refractory models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-027",
+    "title": "A two-bin spike-count bound under refractoriness",
+    "statement": "Under the one-bin refractory update, at most one spike occurs in any pair of adjacent bins.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.refractory_two_bin_bound",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Each bin has at most one spike, and the bin immediately following a spike cannot fire."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The prohibited adjacent-spike pattern gives an upper bound on the two-bin count.",
+    "tags": [
+      "refractory models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-028",
+    "title": "Sustained input produces one spike per two-bin pair",
+    "statement": "With input present in both bins, the one-bin refractory model emits exactly one spike in two consecutive bins, regardless of the initial readiness state.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.sustained_drive_one_per_pair",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Input always causes firing when the model is in the ready state."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "This discrete result describes the maximum sustained firing pattern of the specified refractory model.",
+    "tags": [
+      "refractory models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-029",
+    "title": "The readiness state has period two under sustained input",
+    "statement": "Two steps of sustained input return the readiness state of the one-bin refractory model to its initial value.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.refractory_period_two",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The readiness state is the only memory; there is no additional adaptation."
+    ],
+    "limitations": [
+      "The result concerns the defined discrete model. It does not establish properties of biological circuits, stochastic responses, neurotransmitter actions or electrophysiology."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S01",
+        "locator": "Original PDF pp. 3–4: binary propositions; The theory: nets without circles",
+        "role": "model_inspiration",
+        "note": "Historical background on discrete neurons. This theorem is an original derivation from the specified simplified model, not a verbatim formalization of a theorem in the source."
+      }
+    ],
+    "explanation": "The proof checks the two-step alternation of readiness under sustained input.",
+    "tags": [
+      "refractory models",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-030",
+    "title": "Wake, NREM and REM epochs partition a recording",
+    "statement": "If every epoch has exactly one wake, NREM or REM label, the three state counts sum to the total number of epochs.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.vigilance_partition",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Every epoch has one of three mutually exclusive state labels, with no missing labels."
+    ],
+    "limitations": [
+      "The result concerns recordings reduced to three states. Unscored epochs, human N1/N2/N3 subdivisions and classification error are not represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Methods: in vivo light delivery and sleep recordings",
+        "role": "measurement_context",
+        "note": "Background on state classification. The counting theorem is an original derivation from the recording structure defined in this project."
+      }
+    ],
+    "explanation": "The sum of state-specific counts equals the total number of recorded epochs.",
+    "tags": [
+      "sleep counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-031",
+    "title": "Sleep count equals total epochs minus wake epochs",
+    "statement": "The sum of NREM and REM epoch counts equals the total epoch count minus the wake epoch count.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.sleep_count_from_complement",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "The entire recording has been assigned mutually exclusive wake, NREM or REM labels."
+    ],
+    "limitations": [
+      "The result concerns recordings reduced to three states. Unscored epochs, human N1/N2/N3 subdivisions and classification error are not represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Methods: in vivo light delivery and sleep recordings",
+        "role": "measurement_context",
+        "note": "Background on state classification. The counting theorem is an original derivation from the recording structure defined in this project."
+      }
+    ],
+    "explanation": "Two ways of calculating the total number of sleep epochs give the same result.",
+    "tags": [
+      "sleep counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-032",
+    "title": "Sleep onset and termination are disjoint boundary events",
+    "statement": "A single boundary between two state labels cannot represent both sleep onset and sleep termination.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.onset_termination_disjoint",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Sleep onset is wake-to-sleep; sleep termination is sleep-to-wake."
+    ],
+    "limitations": [
+      "The result concerns recordings reduced to three states. Unscored epochs, human N1/N2/N3 subdivisions and classification error are not represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Methods: in vivo light delivery and sleep recordings",
+        "role": "measurement_context",
+        "note": "Background on state classification. The counting theorem is an original derivation from the recording structure defined in this project."
+      }
+    ],
+    "explanation": "The result excludes simultaneous onset and termination labels at a single modeled boundary.",
+    "tags": [
+      "sleep counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-033",
+    "title": "An NREM-to-REM transition does not terminate sleep",
+    "statement": "An NREM-to-REM transition is not sleep termination when termination is defined as a transition from sleep to wake.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.nrem_to_rem_is_not_sleep_termination",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Termination of sleep as a whole is distinguished from termination of an NREM episode."
+    ],
+    "limitations": [
+      "The result concerns recordings reduced to three states. Unscored epochs, human N1/N2/N3 subdivisions and classification error are not represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Methods: in vivo light delivery and sleep recordings",
+        "role": "measurement_context",
+        "note": "Background on state classification. The counting theorem is an original derivation from the recording structure defined in this project."
+      }
+    ],
+    "explanation": "An NREM episode can end by entering REM. Sleep termination in this model requires entry into wake.",
+    "tags": [
+      "sleep counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-034",
+    "title": "State transitions are bounded by adjacent boundaries",
+    "statement": "A recording of n epochs has at most n - 1 state transitions, with natural-number subtraction truncated at 0.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.transition_count_bound",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "A state change is counted at a boundary between two different adjacent labels."
+    ],
+    "limitations": [
+      "The result concerns recordings reduced to three states. Unscored epochs, human N1/N2/N3 subdivisions and classification error are not represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Methods: in vivo light delivery and sleep recordings",
+        "role": "measurement_context",
+        "note": "Background on state classification. The counting theorem is an original derivation from the recording structure defined in this project."
+      }
+    ],
+    "explanation": "The bound covers short and empty recordings; natural-number subtraction gives a bound of 0 for an empty list.",
+    "tags": [
+      "sleep counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-035",
+    "title": "A constant-state recording has no transitions",
+    "statement": "A recording of any finite length in which every epoch has the same state label has 0 state transitions.",
+    "domain": "neuroscience",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Neuroscience.constant_vigilance_no_transitions",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Every epoch has the same state label."
+    ],
+    "limitations": [
+      "The result concerns recordings reduced to three states. Unscored epochs, human N1/N2/N3 subdivisions and classification error are not represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Methods: in vivo light delivery and sleep recordings",
+        "role": "measurement_context",
+        "note": "Background on state classification. The counting theorem is an original derivation from the recording structure defined in this project."
+      }
+    ],
+    "explanation": "A constant-state sequence provides a control case for transition counting.",
+    "tags": [
+      "sleep counts",
+      "discrete models",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-036",
+    "title": "NREM-to-wake latency after orexin-cell photostimulation",
+    "statement": "During light-phase NREM in mice, 20 Hz orexin-cell photostimulation for 10 seconds reduced post-stimulation wake latency relative to controls.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.orexin_nrem_wake_latency",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Hcrt::ChR2 mice are compared with mCherry controls during the light phase, using 20 Hz stimulation for 10 seconds.",
+      "Compared observation scores are representative values in the same units and over the same observation window.",
+      "Wake latency is measured from the end of stimulation. Trials with awakening during stimulation were excluded from the original analysis."
+    ],
+    "limitations": [
+      "The source sleep state is summarized as NREM. Latency distributions and within-group variability are not formalized.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Fig. 3b",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-037",
+    "title": "REM-to-wake latency after orexin-cell photostimulation",
+    "statement": "During light-phase REM in mice, 20 Hz orexin-cell photostimulation for 10 seconds reduced post-stimulation wake latency relative to controls.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.orexin_rem_wake_latency",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Hcrt::ChR2 mice are compared with mCherry controls during the light phase, using 20 Hz stimulation for 10 seconds.",
+      "Compared observation scores are representative values in the same units and over the same observation window.",
+      "Wake latency is measured from the end of stimulation. Trials with awakening during stimulation were excluded from the original analysis."
+    ],
+    "limitations": [
+      "The claim does not generalize to every stimulation frequency or other brain states.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S02",
+        "locator": "Fig. 3c",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-038",
+    "title": "NREM awakening after locus coeruleus photostimulation",
+    "statement": "In mice during light-phase NREM, 5 Hz photostimulation of locus coeruleus noradrenergic neurons for 5 seconds increased awakening probability.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.locus_coeruleus_awakening",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "ChR2 stimulation targets TH-positive LC neurons during light-phase NREM, using 5 Hz for 5 seconds with 10 ms pulses.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "Longer high-frequency stimulation can have different effects; this result does not justify assuming a monotone arousal effect.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S03",
+        "locator": "Fig. 3; Supplementary Movie 1",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-039",
+    "title": "Wake-episode duration during locus coeruleus photoinhibition",
+    "statement": "In mice during the active dark phase, continuous locus coeruleus photoinhibition for 1 hour shortened wake episodes.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.locus_coeruleus_wake_maintenance",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Halorhodopsin is expressed in LC neurons; continuous photoinhibition lasts 1 hour during the dark phase, with EEG/EMG assessment.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The probability of entering wake and the duration of a wake episode are different outcomes.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S03",
+        "locator": "Fig. 2",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-040",
+    "title": "REM-episode duration during MCH-cell photostimulation",
+    "statement": "In mice during light-phase REM, 20 Hz photostimulation of MCH neurons prolonged REM episodes.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.mch_rem_maintenance",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Tg(Pmch-Cre) mice express ChETA. During the light phase, 20 Hz stimulation begins approximately 10 seconds after stable REM onset and continues until the next state transition.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "REM-episode duration differs from total REM time and REM-onset probability. The result does not generalize to all MCH stimulation protocols.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S04",
+        "locator": "Fig. 2",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-041",
+    "title": "REM maintenance during stimulation of MCH terminals in TMN",
+    "statement": "In mice during light-phase REM, 20 Hz stimulation of MCH terminals in the tuberomammillary nucleus (TMN) prolonged REM episodes.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.mch_tmn_rem_maintenance",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "MCH terminals in TMN are stimulated at 20 Hz during light-phase REM, with EEG/EMG assessment.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "Terminal stimulation does not establish that the pathway is necessary for REM maintenance.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S04",
+        "locator": "Fig. 6",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-042",
+    "title": "SWS entry during light-phase orexin-cell photoinhibition",
+    "statement": "In initially awake mice, 60 seconds of orexin-cell photoinhibition during the late light phase increased the probability of entering slow-wave sleep (SWS).",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.orexin_silencing_daytime_sws",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Orexin/Halo mice receive 60 seconds of orange-light illumination while awake during the later part of the light phase.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The same effect was not demonstrated under the dark-phase condition in the cited paper.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S05",
+        "locator": "Fig. 5G–I",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-043",
+    "title": "Putative serotonergic dorsal raphe firing during orexin-cell photoinhibition",
+    "statement": "In awake mice during the light phase, 60 seconds of orexin-cell photoinhibition reduced firing of simultaneously recorded putative serotonergic dorsal raphe neurons.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.orexin_silencing_raphe_firing",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Orexin/Halo mice undergo 60 seconds of photoinhibition while awake during the light phase. Dorsal raphe neurons are identified as putative serotonergic cells using electrophysiological firing and waveform criteria.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The serotonergic identity of the recorded cells was not established by molecular labeling.",
+      "This comparison alone cannot distinguish monosynaptic from indirect effects.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S05",
+        "locator": "Fig. 7",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-044",
+    "title": "NREM-to-REM transitions during MCH-cell photostimulation",
+    "statement": "In the cited mouse protocol, 10 Hz MCH-cell photostimulation promoted transitions from NREM to REM.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.mch_nrem_rem_transition",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "MCH neurons express ChR2(E123T/T159C). Stimulation uses 10 ms pulses at 10 Hz for 1 minute every 5 minutes; the reported transition effect concerns NREM.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The result reports promotion under the specified intervention and does not establish necessity.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S06",
+        "locator": "Abstract; Results: acute activation of MCH neurons",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-045",
+    "title": "Waking time after MCH-cell ablation",
+    "statement": "Temporally controlled ablation of MCH neurons increased waking time in the cited mouse study.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.mch_ablation_wake_time",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Ablation uses MCH-cell-specific expression of diphtheria toxin A.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "Cell ablation differs from acute photoinhibition and may allow chronic compensation.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S06",
+        "locator": "Abstract; Results: temporally controlled ablation",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-046",
+    "title": "NREM during low-frequency VLPO galanin-cell stimulation",
+    "statement": "In mice during the dark phase, 2 Hz photostimulation of VLPO galanin neurons increased time in NREM.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.vlpo_galanin_low_frequency_sleep",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "GAL-IRES-Cre mice express ChR2; stimulation is delivered at 2 Hz during the dark phase, from 21:00 to 23:00.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "Higher stimulation frequencies can cause effects such as conduction block; a monotone effect is not assumed.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S07",
+        "locator": "Fig. 2; Methods: photoactivation experiments",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-047",
+    "title": "Body temperature after chemogenetic VLPO galanin-cell activation",
+    "statement": "In the cited mouse experiment, chemogenetic activation of VLPO galanin neurons decreased body temperature relative to the saline control condition.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.vlpo_galanin_heat_loss",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "hM3Dq activation with CNO is compared with saline; body temperature is assessed by telemetry.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The proposition does not address whether the temperature change mediates increased sleep.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S07",
+        "locator": "Fig. 5e,f",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-048",
+    "title": "SWS time after chemogenetic parafacial GABA-cell activation",
+    "statement": "In the cited mouse experiment, chemogenetic activation of parafacial GABAergic neurons increased post-injection time in SWS.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.parafacial_slow_wave_sleep",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "Vgat-IRES-Cre mice express hM3Dq in the parafacial zone (PZ); CNO is compared with vehicle.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The result concerns the specified observation period and does not combine other interventions or doses.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S08",
+        "locator": "Fig. 3b; Results: PZ GABAergic neurons promote SWS",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-049",
+    "title": "Wake maintenance during repeated VTA dopamine-cell stimulation",
+    "statement": "Repeated 25 Hz optogenetic stimulation of VTA dopamine neurons for 2 seconds per minute during light-phase ZT0-6 increased waking time in mice.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.vta_dopamine_wake_maintenance",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "TH-positive VTA neurons express ChR2 and receive 25 Hz stimulation for 2 seconds every minute over the first 6 hours of the light phase (ZT0-6), with EEG/EMG assessment.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "The claim does not assign the same effect to all VTA neurons or their projection targets.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S09",
+        "locator": "Fig. 6; Supplementary Fig. 6",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  },
+  {
+    "id": "NEU-050",
+    "title": "REM entry after ventral medulla GABA-cell photostimulation",
+    "statement": "In mice initially in NREM, optogenetic activation of ventral medulla GABAergic neurons increased the probability of entering REM.",
+    "domain": "neuroscience",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Neuroscience.ventral_medulla_rem_promotion",
+    "lean_module": "BioLean.Neuroscience",
+    "assumptions": [
+      "GABAergic neurons express ChR2. Trials begin in NREM, with EEG/EMG assessment.",
+      "Compared observation scores are representative values in the same units and over the same observation window."
+    ],
+    "limitations": [
+      "REM initiation and REM maintenance are distinct outcomes. General necessity or sufficiency under natural conditions is not established.",
+      "Lean checks only the type of the proposition over observation variables. Measured values, statistical uncertainty and the complete experimental protocol are not formalized."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "NEU-S10",
+        "locator": "Fig. 1d; Extended Data Fig. 4a",
+        "role": "empirical_evidence",
+        "note": "A summary of the reported effect direction in the specified experiment. Semantic alignment, conditions and evidential support await expert review."
+      }
+    ],
+    "explanation": "This observation predicate specifies species, experimental protocol, outcome and comparison direction. No experimental observations have been instantiated to prove it.",
+    "tags": [
+      "sleep",
+      "intervention studies",
+      "unreviewed"
+    ]
+  }
+]

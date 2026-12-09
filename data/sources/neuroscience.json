@@ -1,0 +1,92 @@
+[
+  {
+    "id": "NEU-S01",
+    "title": "A logical calculus of the ideas immanent in nervous activity",
+    "url": "https://doi.org/10.1007/BF02478259",
+    "year": 1943,
+    "kind": "model_reference",
+    "accessed": "2026-12-09",
+    "notes": "Background on binary neural activity. Sign-algebra, counting and refractory-model theorems are original derivations from simplified models defined in this project. Inspected original-paper PDF: https://www.cs.cmu.edu/~cdm/resources/McCullochPitts1943.pdf"
+  },
+  {
+    "id": "NEU-S02",
+    "title": "Neural substrates of awakening probed with optogenetic control of hypocretin neurons",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6744371/",
+    "year": 2007,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The original article text and Fig. 3 were inspected. The Methods also provide background for discrete sleep-state labels."
+  },
+  {
+    "id": "NEU-S03",
+    "title": "Tuning arousal with optogenetic modulation of locus coeruleus neurons",
+    "url": "https://www.nature.com/articles/nn.2682",
+    "year": 2010,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The publisher-hosted abstract, Fig. 2-3 headings and Supplementary Movie 1 description were inspected."
+  },
+  {
+    "id": "NEU-S04",
+    "title": "Optogenetic identification of a rapid eye movement sleep modulatory circuit in the hypothalamus",
+    "url": "https://www.nature.com/articles/nn.3522",
+    "year": 2013,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The publisher-hosted abstract and Fig. 2 and Fig. 6 headings were inspected."
+  },
+  {
+    "id": "NEU-S05",
+    "title": "Acute Optogenetic Silencing of Orexin/Hypocretin Neurons Induces Slow-Wave Sleep in Mice",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3864636/",
+    "year": 2011,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "Search-indexed original article text and the Fig. 5 and Fig. 7 captions were inspected."
+  },
+  {
+    "id": "NEU-S06",
+    "title": "Optogenetic Manipulation of Activity and Temporally Controlled Cell-Specific Ablation Reveal a Role for MCH Neurons in Sleep/Wake Regulation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4019803/",
+    "year": 2014,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The original abstract, full-text Methods and opening of the publicly available PDF were inspected. Results-section locators are used where figure identification remained incomplete."
+  },
+  {
+    "id": "NEU-S07",
+    "title": "Galanin neurons in the ventrolateral preoptic area promote sleep and heat loss in mice",
+    "url": "https://www.nature.com/articles/s41467-018-06590-7",
+    "year": 2018,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The photoactivation conditions in the original Methods, the Fig. 5 caption and the 2 Hz experimental condition were inspected."
+  },
+  {
+    "id": "NEU-S08",
+    "title": "The GABAergic parafacial zone is a medullary slow wave sleep-promoting center",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4214681/",
+    "year": 2014,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The original Results and Fig. 3 description were inspected."
+  },
+  {
+    "id": "NEU-S09",
+    "title": "VTA dopaminergic neurons regulate ethologically relevant sleep-wake behaviors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5519826/",
+    "year": 2016,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The original full-text abstract, the publisher-hosted Supplementary Fig. 6 description and the repeated-stimulation account were inspected."
+  },
+  {
+    "id": "NEU-S10",
+    "title": "Control of REM sleep by ventral medulla GABAergic neurons",
+    "url": "https://www.nature.com/articles/nature14979",
+    "year": 2015,
+    "kind": "primary_paper",
+    "accessed": "2026-12-09",
+    "notes": "The original abstract, Fig. 1 and the NREM-to-REM transition account in the author-hosted PDF were inspected."
+  }
+]

@@ -1,0 +1,1628 @@
+[
+  {
+    "id": "GEN-001",
+    "title": "DNA base complementation is an involution",
+    "statement": "Applying canonical DNA complementation twice returns the original base.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.complementBase_involution",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "specific pairing model",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The proof checks the four possible DNA bases.",
+    "tags": [
+      "DNA",
+      "complementation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-002",
+    "title": "No canonical DNA base is self-complementary",
+    "statement": "No canonical DNA base is its own complement in the specified pairing model.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.no_self_complementary_base",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "specific pairing model",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The inequality follows by case analysis on the four bases.",
+    "tags": [
+      "DNA",
+      "complementation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-003",
+    "title": "Complementation preserves sequence length",
+    "statement": "Pointwise complementation preserves DNA sequence length.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.complement_length",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "specific pairing model",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Complementation is defined as a list map, which preserves length.",
+    "tags": [
+      "DNA",
+      "sequences"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-004",
+    "title": "Sequence complementation is an involution",
+    "statement": "Complementing an entire finite DNA sequence twice returns the sequence.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.complement_involution",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "specific pairing model",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The base-level involution extends to sequences by induction.",
+    "tags": [
+      "DNA",
+      "sequences"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-005",
+    "title": "Reverse complementation is an involution",
+    "statement": "Reverse complementation is an involution on finite DNA sequences.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.reverseComplement_involution",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "opposite chain directions and specific pairing",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The proof combines base complementation with reversal of sequence order.",
+    "tags": [
+      "DNA",
+      "reverse complement"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-006",
+    "title": "Reverse complementation reverses concatenation order",
+    "statement": "The reverse complement of s concatenated with t is rc(t) concatenated with rc(s).",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.reverseComplement_append",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "opposite chain directions",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "This property can be used to check strand orientation when assembling sequence fragments.",
+    "tags": [
+      "DNA",
+      "reverse complement",
+      "concatenation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-007",
+    "title": "Complementation preserves GC count",
+    "statement": "DNA complementation preserves the total count of G and C bases.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.complement_preserves_gc",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "G–C pairing model",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Exchanging G and C preserves their combined count across the sequence.",
+    "tags": [
+      "DNA",
+      "GC"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-008",
+    "title": "A complementary duplex has one purine per base pair",
+    "statement": "A strand and its complement contain one purine per modeled base pair.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.duplex_purines",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite sequences contain only the canonical DNA bases A, C, G, and T.",
+      "Complementation is defined by A ↔ T and C ↔ G."
+    ],
+    "limitations": [
+      "Mismatches, modified bases, three-dimensional structure, and reaction kinetics are outside the model.",
+      "Applicability of the model assumptions to a biological sample requires human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S01",
+        "locator": "purine–pyrimidine pairing",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "This counting invariant applies to a fully paired complementary duplex.",
+    "tags": [
+      "DNA",
+      "purines",
+      "invariants"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-009",
+    "title": "Point substitution preserves sequence length",
+    "statement": "A point substitution preserves sequence length.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.substitution_preserves_length",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite A/C/G/T sequences are compared or edited at corresponding positions."
+    ],
+    "limitations": [
+      "By implementation convention, a substitution outside the sequence leaves it unchanged.",
+      "The model does not represent the biological probability or effects of a substitution.",
+      "The operation covers base substitution, rather than every event classified as a point mutation."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S04",
+        "locator": "point-mutation operation (model convention)",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The operation specifies substitution separately from insertion and deletion.",
+    "tags": [
+      "DNA",
+      "mutation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-010",
+    "title": "A sequence has zero positional mismatch distance from itself",
+    "statement": "The positional mismatch distance of a DNA sequence to itself is zero.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.hamming_self",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite A/C/G/T sequences are compared or edited at corresponding positions."
+    ],
+    "limitations": [
+      "The distance does not optimize sequence alignment or estimate evolutionary distance.",
+      "For unequal lengths, this implementation extends the positional mismatch count by assigning one to each unmatched suffix base."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S05",
+        "locator": "Section 5: A Geometrical Model; DNA-alphabet extension",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The distance recursively counts mismatches at corresponding positions.",
+    "tags": [
+      "DNA",
+      "distance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-011",
+    "title": "Positional mismatch distance is symmetric",
+    "statement": "Positional mismatch distance is symmetric.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.hamming_symmetric",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite A/C/G/T sequences are compared or edited at corresponding positions."
+    ],
+    "limitations": [
+      "The distance does not optimize sequence alignment or estimate evolutionary distance.",
+      "For unequal lengths, this implementation extends the positional mismatch count by assigning one to each unmatched suffix base."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S05",
+        "locator": "Section 5: A Geometrical Model; DNA-alphabet extension",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "For unequal lengths, each unmatched suffix base contributes one.",
+    "tags": [
+      "DNA",
+      "distance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-012",
+    "title": "Complementation preserves positional mismatch distance",
+    "statement": "Complementing both DNA sequences preserves their positional mismatch distance.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.hamming_complement",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite A/C/G/T sequences are compared or edited at corresponding positions."
+    ],
+    "limitations": [
+      "The distance does not optimize sequence alignment or estimate evolutionary distance.",
+      "For unequal lengths, this implementation extends the positional mismatch count by assigning one to each unmatched suffix base."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S05",
+        "locator": "Section 5: A Geometrical Model; DNA-alphabet extension",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The proof applies the bijectivity of complementation to positional comparisons.",
+    "tags": [
+      "DNA",
+      "distance",
+      "complementation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-013",
+    "title": "An ideal transcription map preserves sequence length",
+    "statement": "An ideal coding-strand DNA-to-RNA transcription map preserves length.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.transcription_length",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "DNA is written as the coding strand in the 5′-to-3′ direction.",
+      "The ideal alphabet map preserves A/C/G and maps T to U, before any RNA editing."
+    ],
+    "limitations": [
+      "Splicing, RNA editing, terminal additions, and transcription errors are excluded.",
+      "The inverse map converts data representations; it does not assert the presence of reverse transcriptase."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S06",
+        "locator": "Definition",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The model is limited to the alphabet correspondence between a coding strand and an unprocessed transcript.",
+    "tags": [
+      "DNA",
+      "RNA",
+      "transcription"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-014",
+    "title": "The coding-strand DNA/RNA alphabet map is reversible",
+    "statement": "The coding-strand DNA/RNA alphabet maps are inverse on sequences.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.transcription_roundtrip",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "DNA is written as the coding strand in the 5′-to-3′ direction.",
+      "The ideal alphabet map preserves A/C/G and maps T to U, before any RNA editing."
+    ],
+    "limitations": [
+      "Splicing, RNA editing, terminal additions, and transcription errors are excluded.",
+      "The inverse map converts data representations; it does not assert the presence of reverse transcriptase."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S06",
+        "locator": "Definition",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Reversibility concerns the data representation and does not prove a cellular reverse-transcription reaction.",
+    "tags": [
+      "DNA",
+      "RNA",
+      "transcription"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-015",
+    "title": "Zero positional mismatch distance characterizes sequence equality",
+    "statement": "Zero positional mismatch distance is equivalent to exact sequence equality.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.hamming_zero_iff",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Finite A/C/G/T sequences are compared or edited at corresponding positions."
+    ],
+    "limitations": [
+      "The distance does not optimize sequence alignment or estimate evolutionary distance.",
+      "For unequal lengths, this implementation extends the positional mismatch count by assigning one to each unmatched suffix base."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S05",
+        "locator": "Section 5: A Geometrical Model; DNA-alphabet extension",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Induction shows that the absence of mismatches implies identical sequences.",
+    "tags": [
+      "DNA",
+      "distance",
+      "identity"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-016",
+    "title": "The three-base codon space contains 64 entries",
+    "statement": "The explicitly enumerated three-base codon space contains 64 entries.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.codon_count",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The Lean kernel evaluates an explicit enumeration of 4 × 4 × 4 codons.",
+    "tags": [
+      "codons",
+      "combinatorics"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-017",
+    "title": "The standard code assigns three stop codons",
+    "statement": "The standard translation table assigns stop to TAA, TAG, and TGA.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.standard_stops",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The DNA spellings correspond to UAA, UAG, and UGA in RNA.",
+    "tags": [
+      "codons",
+      "termination"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-018",
+    "title": "The standard code contains 61 sense codons",
+    "statement": "There are 61 non-stop entries in the standard translation table.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.standard_sense_count",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Codon enumeration and table lookup determine the count.",
+    "tags": [
+      "codons",
+      "genetic code"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-019",
+    "title": "The standard code represents all 20 listed amino acids",
+    "statement": "Each of the 20 listed standard amino acids has a nonempty codon set.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.every_standard_amino_acid_encoded",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "A finite check establishes that each of the 20 amino acid symbols has an assigned codon.",
+    "tags": [
+      "codons",
+      "amino acids"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-020",
+    "title": "Distinct codons can share an amino acid assignment",
+    "statement": "TTT and TTC are distinct codons with the same standard-code assignment.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.code_is_degenerate",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, TTT/TTC",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The example establishes degeneracy by showing that the codon-to-amino-acid map is not injective.",
+    "tags": [
+      "codons",
+      "degeneracy"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-021",
+    "title": "ATG is the sole internal methionine codon in the standard code",
+    "statement": "ATG is the sole internal methionine codon in the standard table.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.internal_methionine_unique",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs versus Starts rows",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Rules governing permissible initiation codons are outside this statement.",
+    "tags": [
+      "codons",
+      "methionine"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-022",
+    "title": "TGG is the sole tryptophan codon in the standard code",
+    "statement": "TGG is the sole tryptophan codon in the standard table.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.internal_tryptophan_unique",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The result is specific to this table and does not automatically extend to mitochondrial or other translation tables.",
+    "tags": [
+      "codons",
+      "tryptophan"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-023",
+    "title": "The standard code assigns six codons to leucine",
+    "statement": "Leucine has six assigned codons in the standard table.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.leucine_six_codons",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The count does not imply equal codon usage or translation efficiency.",
+    "tags": [
+      "codons",
+      "leucine"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-024",
+    "title": "The maximal degeneracy of the standard code is six",
+    "statement": "Every listed amino acid has at most six standard codons; Arg and Ser each have six.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.maximal_standard_degeneracy",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The proof checks an upper bound across all 20 amino acids and examples that attain it.",
+    "tags": [
+      "codons",
+      "degeneracy"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-025",
+    "title": "Eight codon families are invariant to the third base",
+    "statement": "Eight codon-prefix families have the same standard assignment for all four third bases.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.fourfold_family_count",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=1, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "This finite statement verifies a block structure in the translation table.",
+    "tags": [
+      "codons",
+      "degeneracy"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-026",
+    "title": "Standard and vertebrate mitochondrial tables differ at four codons",
+    "statement": "NCBI tables 1 and 2 differ at TGA, ATA, AGA, and AGG.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.vertebrate_mitochondrial_reassignments",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=2, Differences from the Standard Code",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The comparison uses the AAs rows and excludes initiation rules.",
+    "tags": [
+      "codons",
+      "mitochondria"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-027",
+    "title": "NCBI table 2 contains four stop-labeled entries",
+    "statement": "NCBI vertebrate mitochondrial table 2 contains four stop-labeled entries.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.mitochondrial_table_stops",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The model fixes the NCBI genetic code tables to the entries transcribed here.",
+      "Codons use DNA notation with T; the comparison concerns internal amino acid assignments."
+    ],
+    "limitations": [
+      "Initiation rules, recoding, selenocysteine, and translation efficiency are excluded.",
+      "Accurate copying of the tables and applicability to a species or cellular compartment require human review.",
+      "The AGA/AGG stop labels do not establish a shared termination mechanism across all vertebrates."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S02",
+        "locator": "transl_table=2, AAs row",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The result describes database entries; it does not establish the mechanism of translation termination.",
+    "tags": [
+      "codons",
+      "mitochondria",
+      "termination"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-028",
+    "title": "Triplet-length insertions preserve downstream frame phase",
+    "statement": "Adding a multiple of three bases preserves downstream frame phase modulo three.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.triplet_insertion_preserves_frame",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Reading-frame phase is represented by the remainder modulo three.",
+      "The insertion length is a nonnegative multiple of three bases, 3k."
+    ],
+    "limitations": [
+      "The statement makes no claim about new stop codons, splicing, or preservation of protein function."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S07",
+        "locator": "Definition: three-base codon",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The arithmetic concerns reading-frame phase. Formation of stop codons and effects on protein function are separate questions.",
+    "tags": [
+      "codons",
+      "reading frame",
+      "insertion"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-029",
+    "title": "A diploid single-locus cross has four allele-copy pairings",
+    "statement": "Two equally weighted allele-copy choices per parent generate four gamete-pair outcomes.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.cross_has_four_gamete_pairs",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "The Reproductive Cells of the Hybrids",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Allele-copy choices are counted separately even when the two copies carry the same allele.",
+    "tags": [
+      "Mendelian inheritance",
+      "gametes"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-030",
+    "title": "An Aa-by-Aa cross has a 1:2:1 allele-dose ratio",
+    "statement": "An Aa-by-Aa cross has allele-dose counts 1:2:1 under equal segregation.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.monohybrid_genotype_ratio",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "The First Generation from the Hybrids; reproductive-cell combinations",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The ratio is an expectation under the model; it does not fix the observed ratio in a finite set of offspring.",
+    "tags": [
+      "Mendelian inheritance",
+      "genotype"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-031",
+    "title": "Complete dominance gives a 3:1 monohybrid phenotype ratio",
+    "statement": "An Aa-by-Aa cross has dominant/recessive outcome counts 3:1 under complete dominance.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.monohybrid_dominant_ratio",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded.",
+      "The allele represented by true is completely dominant in the phenotype model."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "The First Generation from the Hybrids",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The phenotype model adds complete dominance to the segregation assumptions.",
+    "tags": [
+      "Mendelian inheritance",
+      "dominance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-032",
+    "title": "An Aa-by-aa testcross has a 1:1 phenotype ratio",
+    "statement": "An Aa-by-aa testcross has equal dominant and recessive outcome counts.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.testcross_equal_phenotypes",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded.",
+      "The allele represented by true is completely dominant in the phenotype model."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "The Reproductive Cells of the Hybrids; reciprocal crosses",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Integer outcome counts express the ratio without floating-point error.",
+    "tags": [
+      "Mendelian inheritance",
+      "testcross"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-033",
+    "title": "An AA-by-aa cross produces only heterozygous model outcomes",
+    "statement": "All outcomes of an AA-by-aa cross are heterozygous.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.opposite_homozygotes_all_heterozygous",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "The Forms of the Hybrids",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The result follows in a single-locus model without mutation or abnormal segregation.",
+    "tags": [
+      "Mendelian inheritance",
+      "heterozygosity"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-034",
+    "title": "Independent loci give a 9:3:3:1 dihybrid phenotype ratio",
+    "statement": "Independent, completely dominant loci produce a 9:3:3:1 dihybrid phenotype ratio.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.independent_dihybrid_ratio",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded.",
+      "The allele represented by true is completely dominant in the phenotype model.",
+      "The two loci assort independently."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "The Offspring of Hybrids in Which Several Differentiating Characters Are Associated",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "The proof enumerates the Cartesian product of two single-locus outcome spaces.",
+    "tags": [
+      "Mendelian inheritance",
+      "independent assortment"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-035",
+    "title": "Allele dosage is symmetric in parental origin",
+    "statement": "Allele dosage is invariant under exchange of maternal and paternal origin.",
+    "domain": "genetics",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Genetics.allele_dosage_parent_symmetric",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The diploid, biallelic single-locus model selects either allele copy from each parent with equal probability.",
+      "Mutation, selection, and segregation distortion are excluded."
+    ],
+    "limitations": [
+      "Counts refer to equally weighted entries in the outcome space, not measured numbers of organisms.",
+      "Linkage, epistasis, incomplete penetrance, and imprinting are outside the model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "GEN-S03",
+        "locator": "reciprocal crossing model",
+        "role": "model_reference",
+        "note": "The source motivates the model or table. This Lean theorem is independently derived from the stated definitions."
+      }
+    ],
+    "explanation": "Symmetry of allele dosage does not establish the absence of biological parent-of-origin effects.",
+    "tags": [
+      "Mendelian inheritance",
+      "parental origin"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-036",
+    "title": "Intermediate-density DNA at 1.0 generations after the nitrogen shift",
+    "statement": "At 1.0 generations after a heavy-to-light nitrogen shift, the reported E. coli DNA formed an intermediate-density band.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.first_generation_hybrid",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "15N-labeled E. coli B is transferred to 14N medium and compared using a CsCl density gradient.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "Detection of a band depends on the measurement detection limit.",
+      "elapsedGenerationTenths = 10 represents the 1.0-generation sampling point in the original figure.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S08",
+        "locator": "Fig. 4, 1.0-generation sample",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "DNA replication",
+      "isotopes"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-037",
+    "title": "Light and intermediate-density DNA at 1.9 generations",
+    "statement": "At the reported 1.9-generation sampling point, light and intermediate DNA bands were present.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.second_generation_two_bands",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The observation concerns the 1.9-generation sample in the original figure under the same culture and separation conditions.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The predicate does not assert an exact equal ratio at 2.0 generations; it represents the reported 1.9-generation sample as 19/10.",
+      "Band resolution and detection thresholds are not modeled in the logical formula.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S08",
+        "locator": "Fig. 4, 1.9-generation sample",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "DNA replication",
+      "isotopes"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-038",
+    "title": "Blending releases a larger fraction of sulfur than phosphorus label after T2 infection",
+    "statement": "In the reported T2 infection assay, blending released a larger fraction of sulfur label than phosphorus label.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.phage_labels_differential_release",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The scope is the reported T2 infection assay with infected cells and Waring blender treatment.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The statement does not exclude entry of every molecule other than DNA.",
+      "Raw data and uncertainty in the percentages have not been entered.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S09",
+        "locator": "Abstract, point 4",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "bacteriophage",
+      "DNA"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-039",
+    "title": "DNase inactivates the pneumococcal transforming fraction",
+    "statement": "Purified DNase treatment inactivated the reported type III pneumococcal transforming fraction.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.dnase_inactivates_transforming_fraction",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The comparison uses an active fraction from type III pneumococci and susceptible recipient bacteria.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "Enzyme purity, treatment amount, culture conditions, and detection limits must be checked in the original paper.",
+      "The statement does not generalize to every DNA degradation reaction or to inheritance in all organisms.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S10",
+        "locator": "Abstract and enzymatic inactivation experiments",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "transformation",
+      "DNase"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-040",
+    "title": "Transforming activity persists after RNase treatment",
+    "statement": "Ribonuclease did not abolish transforming activity under the reported pneumococcal assay conditions.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.rnase_preserves_transforming_fraction",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The observation uses the reported RNase treatment and pneumococcal transformation assay.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The observation does not establish that RNA cannot carry genetic information in other settings.",
+      "The predicate records detectable activity without asserting an unchanged activity value.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S11",
+        "locator": "Enzymatic analysis of purified transforming material",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "transformation",
+      "RNase"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-041",
+    "title": "Poly-U increases phenylalanine incorporation in a cell-free system",
+    "statement": "Poly-U increased phenylalanine incorporation in the reported cell-free E. coli system.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.polyU_stimulates_phenylalanine",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "Conditions with and without poly-U use the same labeled amino acid, reaction time, and measurement units.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The observation schema represents measurements such as counts per minute as integers in common units.",
+      "This result alone does not constitute a complete decoding of the genetic code.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S12",
+        "locator": "Tables 6–8; Results: polyuridylic acid",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "translation",
+      "poly-U"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-042",
+    "title": "RNase reduces poly-U-dependent phenylalanine incorporation",
+    "statement": "RNase reduced poly-U-dependent phenylalanine incorporation in the reported cell-free system.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.rnase_inhibits_polyU_incorporation",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The comparison uses E. coli extract and poly-U in matched complete reactions with and without added RNase.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The comparison concerns measurements with the enzyme dose, reaction time, and units specified consistently.",
+      "The model omits the mechanism of RNA degradation and statistical uncertainty.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S12",
+        "locator": "Table 7; Results preceding Table 7",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "translation",
+      "RNase"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-043",
+    "title": "unc-22 dsRNA produces stronger interference than individual strands",
+    "statement": "Injected unc-22 dsRNA produced stronger interference than individual purified strands in the reported C. elegans assays.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.dsRNA_stronger_than_single_strands",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The target is restricted to unc-22, and RNA mass is matched in the reported comparison.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The dose in matchedTargetAndDose refers to RNA mass, not equal molar amounts.",
+      "The definition of the interference score requires review; the score need not directly measure expression level.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S13",
+        "locator": "Table 1; RNA preparation and injection methods",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "RNAi",
+      "nematodes"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-044",
+    "title": "lacZ RNAi reduces the matching nuclear reporter in PD4251 worms",
+    "statement": "In PD4251 worms, lacZ dsRNA reduced the matching nuclear reporter while the unrelated mitochondrial GFP reporter was retained.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.rnai_sequence_specificity",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The PD4251 strain, lacZ target, nuclear GFP–LacZ reporter, and mitochondrial GFP reporter must match the reported system.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "This is not a general theorem excluding interference with other genes that share similar sequences.",
+      "The Bool representation omits the threshold for reduced fluorescence and any residual fluorescent cells.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S13",
+        "locator": "Fig. 2; Table 1 reporter description",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "RNAi",
+      "specificity"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-045",
+    "title": "Dual crRNA/tracrRNA supports SpCas9 cleavage",
+    "statement": "Dual crRNA/tracrRNA supported target DNA cleavage by purified SpCas9 relative to crRNA alone.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.dualRNA_supports_cas9_cleavage",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The assay uses purified SpCas9, a matching target sequence, a suitable PAM, and the reported reaction conditions.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The statement does not generalize to cellular editing efficiency, off-target effects, or all Cas proteins.",
+      "The schema supports comparison of entered observations; cleavage measurements have not been entered.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S14",
+        "locator": "Fig. 1; dual-RNA-dependent cleavage",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "CRISPR",
+      "Cas9"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-046",
+    "title": "The longer chimeric guide supports SpCas9 cleavage in vitro",
+    "statement": "The tested longer chimeric guide RNA supported sequence-directed SpCas9 cleavage in vitro.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.chimeric_guide_supports_cleavage",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The effective longer chimeric guide is specified by ChimericGuideDesign.jinek2012Long, with matching DNA and PAM.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The statement does not assert that every chimeric guide is effective; a shorter design had low activity.",
+      "A typed identifier distinguishes guide designs, but the nucleotide sequence itself is not encoded in the type.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S14",
+        "locator": "Fig. 5B–D; chimeric guide design",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "CRISPR",
+      "guide RNA"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-047",
+    "title": "CRISPR editing at EMX1 in cultured human cells",
+    "statement": "Cong et al. detected CRISPR/Cas-mediated editing at EMX1 in cultured human cells.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.cas9_human_target_editing",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The observation uses the reported 293FT cells, EMX1 target, and corresponding comparison conditions.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The original cell line, delivery method, and guide sequence require separate verification.",
+      "The result does not guarantee successful or safe editing in every cell type or locus.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S15",
+        "locator": "Fig. 1D–E; 293FT transfection and SURVEYOR/Sanger validation",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "CRISPR",
+      "genome editing"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-048",
+    "title": "Targeted C-to-T conversion by cytosine base editing",
+    "statement": "Cytosine base editors produced targeted C-to-T conversion in the reported human-cell experiments.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.cytosine_base_conversion",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The reported editor variant, cell line, target locus, and activity window must be specified.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "Editing efficiency depends on the locus and experimental conditions.",
+      "The predicate does not assert the complete absence of double-strand breaks or by-products.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result.",
+      "Matching the editor identity, cell line, target sequence, and measurement method to the paper depends on metadata and human review. The current observation predicate does not itself verify those matches."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S16",
+        "locator": "Fig. 2 and Abstract; BE2/BE3 cell experiments",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "This partial observation predicate records the editing method, the direction of base conversion, and the comparison with a control. It does not fully formalize the reported base-editing experiment. Editor identity, cell line, target sequence, and assay details remain in metadata. No instances containing measured data have been entered.",
+    "tags": [
+      "base editing",
+      "C→T"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-049",
+    "title": "Targeted A-to-G conversion by adenine base editing",
+    "statement": "Adenine base editors produced targeted A-to-G conversion in the reported human-cell experiments.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.adenine_base_conversion",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The reported ABE design, cultured human cells, and target locus must be specified.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The conversion is represented as A-to-G on one DNA strand; the complementary-strand change is omitted.",
+      "The simple comparison does not encode efficiency, off-target effects, or repair pathways.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result.",
+      "Matching the editor identity, cell line, target sequence, and measurement method to the paper depends on metadata and human review. The current observation predicate does not itself verify those matches."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S17",
+        "locator": "Abstract; Fig. 3; human genomic targets",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "This partial observation predicate records the editing method, the direction of base conversion, and the comparison with a control. It does not fully formalize the reported base-editing experiment. Editor identity, cell line, target sequence, and assay details remain in metadata. No instances containing measured data have been entered.",
+    "tags": [
+      "base editing",
+      "A→G"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "GEN-050",
+    "title": "Targeted insertions and deletions by prime editing",
+    "statement": "Prime editing produced both targeted insertions and targeted deletions in separate reported human-cell edits.",
+    "domain": "genetics",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Genetics.prime_editing_indels",
+    "lean_module": "BioLean.Genetics",
+    "assumptions": [
+      "The insertion and deletion examples are supplied as separate observation records.",
+      "A corresponding observation record is required; no measured values or proofs of these observations have been entered."
+    ],
+    "limitations": [
+      "The statement does not imply that insertion and deletion occurred simultaneously at the same locus in the same cell.",
+      "The predicate makes no claim about length limits or the feasibility of arbitrary edits.",
+      "This Lean declaration specifies an observation predicate. It does not prove the experimental result."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "GEN-S18",
+        "locator": "Abstract; insertion/deletion experiments",
+        "role": "empirical_evidence",
+        "note": "The paper reports a result under specified conditions. Correspondence with the formal statement awaits human review."
+      }
+    ],
+    "explanation": "The paper-derived claim is represented as a Prop on a structure recording conditions and observations. Type checking and biological support require separate assessment.",
+    "tags": [
+      "prime editing",
+      "insertion",
+      "deletion"
+    ],
+    "review_status": "unreviewed"
+  }
+]

@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "POP-001",
+    "title": "Infection transfers conserve population",
+    "statement": "Moving n individuals from S to I preserves the total S+I+R.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.infection_conserves_population",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-002",
+    "title": "Removal transfers conserve population",
+    "statement": "Moving n individuals from I to R preserves the total S+I+R.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.recovery_conserves_population",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-003",
+    "title": "Vaccination transfers conserve population",
+    "statement": "A direct S-to-R transfer preserves population size in the extended compartment model.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.vaccination_conserves_population",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process.",
+      "Vaccination is an extension defined here as a complete S-to-R transfer. Partial immunity is outside this model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-004",
+    "title": "Feasible infection transfers preserve nonnegative counts",
+    "statement": "A nonnegative infection transfer not exceeding S preserves nonnegativity of all compartments.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.feasible_infection_nonnegative",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-005",
+    "title": "Feasible removal transfers preserve nonnegative counts",
+    "statement": "A nonnegative removal transfer not exceeding I preserves nonnegativity of all compartments.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.feasible_recovery_nonnegative",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-006",
+    "title": "Finite SIR event sequences conserve population",
+    "statement": "Every finite sequence of infection, removal and vaccination count transfers preserves the initial population total.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.sir_trace_conserves_population",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process.",
+      "Vaccination is an extension defined here as a complete S-to-R transfer. Partial immunity is outside this model."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-007",
+    "title": "Infection transfers cannot increase susceptible counts",
+    "statement": "A nonnegative infection transfer cannot increase the susceptible compartment.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.infection_does_not_increase_susceptible",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-008",
+    "title": "Removal transfers cannot decrease removed counts",
+    "statement": "A nonnegative removal transfer cannot decrease the removed compartment.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.recovery_does_not_decrease_removed",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-009",
+    "title": "Cumulative infection transfers equal susceptible loss",
+    "statement": "Two infection-only transfers decrease S by exactly the sum of their counts.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.infections_equal_susceptible_loss",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-010",
+    "title": "Simultaneous SEIR flows conserve population",
+    "statement": "Simultaneous S-to-E, E-to-I and I-to-R count flows preserve the SEIR population total.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.seir_conserves_population",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process.",
+      "The explicit SEIR update is a compartment extension defined in this project, rather than a complete reconstruction of the original paper."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SEIR",
+      "compartments",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-011",
+    "title": "Feasible SEIR flows preserve nonnegative counts",
+    "statement": "From an initially nonnegative SEIR state, feasible nonnegative flows leave all four compartments nonnegative.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.seir_feasible_step_nonnegative",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process.",
+      "The explicit SEIR update is a compartment extension defined in this project, rather than a complete reconstruction of the original paper.",
+      "An individual entering a compartment within a step may move to the next compartment in that same step. No fixed latent period is represented."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SEIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-012",
+    "title": "Infectious growth depends on progression and removal",
+    "statement": "In this SEIR count update, I increases exactly when progression exceeds removal.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.seir_infectious_grows_iff_progression_exceeds_removal",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "S, I and R, and E in the SEIR model, are mutually exclusive compartments.",
+      "Births and migration are absent. R includes individuals removed from the infection process through recovery, death or other modeled removal events.",
+      "The update equations use integers. Interpreting them as physical events requires separate checks of nonnegative counts and feasible transfers."
+    ],
+    "limitations": [
+      "The proof does not establish infection rates, contact structure or a continuous-time event process.",
+      "The explicit SEIR update is a compartment extension defined in this project, rather than a complete reconstruction of the original paper."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S01",
+        "locator": "p.701, General Theory; project-defined discrete compartment update",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Integer count balances follow from explicitly defined compartment transfers. The cited paper provides model background; the discrete proposition is derived in this implementation.",
+    "tags": [
+      "SEIR",
+      "compartments",
+      "feasibility"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-013",
+    "title": "Association conserves A moieties",
+    "statement": "The association A+B to C preserves the total number of A moieties A+C.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.association_conserves_a_moiety",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "reaction-network",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-014",
+    "title": "Association conserves B moieties",
+    "statement": "The association A+B to C preserves the total number of B moieties B+C.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.association_conserves_b_moiety",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "reaction-network",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-015",
+    "title": "Association reduces particle count by the number of events",
+    "statement": "After n A+B-to-C association events, the number of separate particles decreases by n.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.association_reduces_particle_count",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "reaction-network",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-016",
+    "title": "Enzyme binding conserves total enzyme",
+    "statement": "Enzyme binding E+S to C preserves free-enzyme plus complex count.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.binding_conserves_enzyme",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "enzyme",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-017",
+    "title": "Enzyme binding conserves substrate moieties",
+    "statement": "Enzyme binding preserves the substrate-moiety total S+C+P.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.binding_conserves_substrate_moiety",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "enzyme",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-018",
+    "title": "Catalysis conserves total enzyme",
+    "statement": "The catalytic step C to E+P preserves E+C.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.catalysis_conserves_enzyme",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "enzyme",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-019",
+    "title": "Catalysis conserves substrate moieties",
+    "statement": "The catalytic step preserves S+C+P.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.catalysis_conserves_substrate_moiety",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "enzyme",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-020",
+    "title": "A binding–catalysis cycle restores enzyme counts",
+    "statement": "A cycle of n binding and n catalytic events restores E and C while converting n S into n P.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.catalytic_cycle_transfers_substrate_to_product",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "enzyme",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-021",
+    "title": "Dimerisation conserves monomer equivalents",
+    "statement": "Dimerisation 2M to D preserves the subunit count M+2D.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.dimerisation_conserves_subunits",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "reaction-network",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-022",
+    "title": "Available monomers constrain dimerisation events",
+    "statement": "Nonnegative monomer count after n dimerisations requires 2n no greater than the initial monomer count.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.feasible_dimerisation_limits_events",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Stoichiometric coefficients are fixed. Synthesis, degradation and transport outside the stated reaction are excluded.",
+      "Molecule counts are integers. Physical reaction events must satisfy nonnegativity and available-molecule constraints."
+    ],
+    "limitations": [
+      "Reaction rates, equilibrium, probability distributions and correctness of the Gillespie algorithm are outside the proof.",
+      "Applicability to a particular enzyme or biochemical system requires assessment of its assumptions."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S02",
+        "locator": "Sections II–III: molecular counts and reaction channels; project-defined stoichiometric examples",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "Conserved quantities or resource requirements are derived from the specified molecule-count updates. The source provides background for reaction-event representations; these Lean examples were constructed for this corpus.",
+    "tags": [
+      "stoichiometry",
+      "reaction-network",
+      "conservation"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-023",
+    "title": "Migration between patches conserves total population",
+    "statement": "Migration between two patches without losses preserves their combined population.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.migration_conserves_total",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population.",
+      "Deaths and reproduction during migration are excluded. Signed reverse transfers also require separate feasibility checks."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "migration",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-024",
+    "title": "Feasible migration preserves nonnegative patch counts",
+    "statement": "A feasible nonnegative transfer preserves nonnegativity in both patches.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.feasible_migration_nonnegative",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population.",
+      "Deaths and reproduction during migration are excluded. Signed reverse transfers also require separate feasibility checks."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "migration",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-025",
+    "title": "Reverse migration restores the initial counts",
+    "statement": "A transfer followed by its signed reverse restores both patch counts.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.reverse_migration_restores_counts",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population.",
+      "Deaths and reproduction during migration are excluded. Signed reverse transfers also require separate feasibility checks."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "migration",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-026",
+    "title": "Finite migration sequences conserve total population",
+    "statement": "Any finite sequence of lossless transfers preserves combined patch population.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.migration_trace_conserves_total",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population.",
+      "Deaths and reproduction during migration are excluded. Signed reverse transfers also require separate feasibility checks."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "migration",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-027",
+    "title": "Population growth is equivalent to excess entries",
+    "statement": "Population grows exactly when births plus immigration exceed deaths plus emigration in the bookkeeping model.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.demographic_growth_iff_entries_exceed_exits",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "demography",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-028",
+    "title": "Constant population size requires balanced flows",
+    "statement": "Population size is stationary exactly when total entries equal total exits.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.demographic_stationarity_iff_balance",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "demography",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-029",
+    "title": "Population changes add across two periods",
+    "statement": "Two-period population change is total births and immigration minus total deaths and emigration.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.demographic_two_period_balance",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "demography",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-030",
+    "title": "Feasible demographic flows give a nonnegative population",
+    "statement": "If exits do not exceed the initial population plus entries, the updated count is nonnegative.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.demographic_feasibility",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Changes in population size are counted as explicit demographic events.",
+      "Time intervals and counting units are aligned. Unrecorded entries, exits and adjustment residuals are excluded."
+    ],
+    "limitations": [
+      "Statistical estimation error is not represented. These identities do not establish predictive performance for a population."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S03",
+        "locator": "Components of Population Change; Natural Increase; Net International Migration",
+        "role": "model_background",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "The official components of population change motivate discrete bookkeeping for two-patch migration or births, deaths and migration. The mathematical results are derived in this implementation.",
+    "tags": [
+      "demography",
+      "population-counts",
+      "balance"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-031",
+    "title": "Capped recruitment respects capacity",
+    "statement": "In the declared capped-recruitment model min(N+B,K), the updated population never exceeds K.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.recruitment_respects_capacity",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Population N, recruitment B and capacity K are natural numbers.",
+      "The update is defined as min(N+B,K). Inputs with an existing population above K are truncated to capacity."
+    ],
+    "limitations": [
+      "This update does not formalize the cited resource-competition model or the logistic differential equation.",
+      "No evidence is supplied that justifies a constant K in a particular environment."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract: resource limitation (motivation only; capped model authored in this project)",
+        "role": "motivation_only",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "An elementary capped-recruitment model motivated by finite resources. Tilman is cited for that biological motivation only; the min update is defined here and is not attributed to the paper.",
+    "tags": [
+      "finite-capacity",
+      "toy-model",
+      "recruitment"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-032",
+    "title": "Recruitment below capacity preserves existing individuals",
+    "statement": "If N is no greater than K, capped recruitment cannot reduce the existing population.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.recruitment_preserves_existing_below_capacity",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Population N, recruitment B and capacity K are natural numbers.",
+      "The update is defined as min(N+B,K). Inputs with an existing population above K are truncated to capacity."
+    ],
+    "limitations": [
+      "This update does not formalize the cited resource-competition model or the logistic differential equation.",
+      "No evidence is supplied that justifies a constant K in a particular environment."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract: resource limitation (motivation only; capped model authored in this project)",
+        "role": "motivation_only",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "An elementary capped-recruitment model motivated by finite resources. Tilman is cited for that biological motivation only; the min update is defined here and is not attributed to the paper.",
+    "tags": [
+      "finite-capacity",
+      "toy-model",
+      "recruitment"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-033",
+    "title": "Recruitment below capacity is additive",
+    "statement": "When N+B is at most K, capped recruitment returns N+B exactly.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.recruitment_below_capacity_is_additive",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Population N, recruitment B and capacity K are natural numbers.",
+      "The update is defined as min(N+B,K). Inputs with an existing population above K are truncated to capacity."
+    ],
+    "limitations": [
+      "This update does not formalize the cited resource-competition model or the logistic differential equation.",
+      "No evidence is supplied that justifies a constant K in a particular environment."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract: resource limitation (motivation only; capped model authored in this project)",
+        "role": "motivation_only",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "An elementary capped-recruitment model motivated by finite resources. Tilman is cited for that biological motivation only; the min update is defined here and is not attributed to the paper.",
+    "tags": [
+      "finite-capacity",
+      "toy-model",
+      "recruitment"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-034",
+    "title": "Additional recruitment at capacity leaves the count unchanged",
+    "statement": "At capacity K, any additional recruitment leaves the capped population at K.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.recruitment_at_capacity_is_saturated",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Population N, recruitment B and capacity K are natural numbers.",
+      "The update is defined as min(N+B,K). Inputs with an existing population above K are truncated to capacity."
+    ],
+    "limitations": [
+      "This update does not formalize the cited resource-competition model or the logistic differential equation.",
+      "No evidence is supplied that justifies a constant K in a particular environment."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract: resource limitation (motivation only; capped model authored in this project)",
+        "role": "motivation_only",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "An elementary capped-recruitment model motivated by finite resources. Tilman is cited for that biological motivation only; the min update is defined here and is not attributed to the paper.",
+    "tags": [
+      "finite-capacity",
+      "toy-model",
+      "recruitment"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-035",
+    "title": "Two independently capped patches respect joint capacity",
+    "statement": "Independently capped recruitment in two patches keeps their combined count below the sum of their capacities.",
+    "domain": "population",
+    "kind": "model_theorem",
+    "lean_declaration": "BioLean.Population.two_patches_respect_joint_capacity",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Population N, recruitment B and capacity K are natural numbers.",
+      "The update is defined as min(N+B,K). Inputs with an existing population above K are truncated to capacity."
+    ],
+    "limitations": [
+      "This update does not formalize the cited resource-competition model or the logistic differential equation.",
+      "No evidence is supplied that justifies a constant K in a particular environment."
+    ],
+    "evidence_status": "model_only",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract: resource limitation (motivation only; capped model authored in this project)",
+        "role": "motivation_only",
+        "note": "Model background. The Lean result does not establish empirical truth."
+      }
+    ],
+    "explanation": "An elementary capped-recruitment model motivated by finite resources. Tilman is cited for that biological motivation only; the min update is defined here and is not attributed to the paper.",
+    "tags": [
+      "finite-capacity",
+      "toy-model",
+      "recruitment"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-036",
+    "title": "Mean fitness increased over 2,000 generations",
+    "statement": "Mean relative fitness increased over the first 2,000 generations in the glucose-limited E. coli LTEE.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.lenskiFitnessIncreased",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Twelve E. coli populations were serially propagated in glucose-limited medium. Relative fitness refers to the competition assays in the original study.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "Only the direction of change is specified. The reported increase of approximately 37%, variation and competition-assay calculations are not formalized.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S04",
+        "locator": "Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "experimental-evolution"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-037",
+    "title": "Fitness gains slowed in later generations",
+    "statement": "Fitness gains per generation were slower later than earlier in the first 2,000 generations.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.lenskiFitnessGainDecelerated",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The culture conditions are those of POP-036. Early and late refer to the intervals compared in the original paper.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "Interval lengths and estimation procedures are not fixed in the Lean definition. Refinement requires the original time-series data.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S04",
+        "locator": "Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "experimental-evolution"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-038",
+    "title": "Citrate use appeared in one of twelve populations",
+    "statement": "In the oxic glucose-limited LTEE, citrate use was detected in one of twelve populations after 30,000 and by 31,500 generations.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.citrateInnovationDetected",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The twelve LTEE populations studied, under oxic conditions with citrate available.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "The predicate represents an interval for first detection. It does not generalize to all E. coli or to anoxic conditions.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S05",
+        "locator": "Abstract; Results: Evolution of Cit+ Function in Population Ara-3; Fig. 1",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "experimental-evolution"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-039",
+    "title": "Citrate use reappeared in replays from later clones",
+    "statement": "Replay experiments found no Cit+ among ancestral cells but did find Cit+ among later clones.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.citrateReplayPositiveOnlyInLaterClones",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The replay experiments using ancestral and later clones in the cited paper.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "Only the presence or absence of successful replays is represented. Trial counts, mutation rates and statistical significance are omitted; no causal mechanism is proved.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S05",
+        "locator": "Abstract; Evolutionary Replay Experiments",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "experimental-evolution"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-040",
+    "title": "Population size increased following citrate-use innovation",
+    "statement": "Population size increased following the emergence and spread of citrate use in the focal LTEE population.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.citratePopulationExpansion",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Measurements before and after the emergence of Cit+ in the cited study are compared on the same scale.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "The predicate specifies the direction of temporal change. It does not encode an effect size adjusted for other factors or an independent causal identification.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S05",
+        "locator": "Abstract; Results: Evolution of Cit+ Function in Population Ara-3; Fig. 1",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "experimental-evolution"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-041",
+    "title": "Intrinsic noise contributes to expression variability",
+    "statement": "A positive intrinsic component of expression noise was detected in the E. coli dual-reporter experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.intrinsicExpressionNoiseDetected",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The E. coli strains and dual reporters under equivalent promoters used in the original study.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "Only positivity of the variance component is specified. Corrections, normalization, measurement error and contribution magnitude are not formalized.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S06",
+        "locator": "Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "gene-expression"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-042",
+    "title": "Extrinsic noise contributes to expression variability",
+    "statement": "A positive extrinsic component of expression noise was detected in the same dual-reporter experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.extrinsicExpressionNoiseDetected",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The experimental system and intrinsic/extrinsic decomposition are those of POP-041.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "Validity of the decomposition depends on the measurement model in the original study. It is not a universal statement about cells.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S06",
+        "locator": "Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "gene-expression"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-043",
+    "title": "Persister cells had reduced growth rates",
+    "statement": "Persister cells had reduced growth rates relative to normally growing cells in the E. coli microfluidic experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.persistersGrowMoreSlowly",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The original strains and microfluidic conditions for tracking individual cells.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "Detailed strain, antibiotic and exposure-duration fields have not been added. The claim does not generalize to all antibiotics or persistence mechanisms.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S07",
+        "locator": "Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "persistence"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-044",
+    "title": "Regrown persister cells retained antibiotic sensitivity",
+    "statement": "Cells regrown from the observed antibiotic survivors remained sensitive to the antibiotic.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.persistenceIsNotInheritedResistance",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "A subset of an antibiotic-exposed population survived, and cells regrown from those survivors were assessed.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "An observation specification relevant to distinguishing persistence from inherited resistance. Susceptibility thresholds and assay methods require explicit refinement beyond categorical labels.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S07",
+        "locator": "Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "persistence"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-045",
+    "title": "Species richness declined after starfish removal",
+    "statement": "Macroscopic species richness declined in the Pisaster-removal area at Mukkaw Bay.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.starfishRemovalReducesRichness",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "A rocky intertidal plot approximately 8 by 2 m in which Pisaster ochraceus was removed.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "A before–after comparison in a particular plot. The original counting scheme concerns macroscopic organisms and excludes fish and starfish feeding outside the plot.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S08",
+        "locator": "p.67, Experimental Procedures and Results",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "ecology"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-046",
+    "title": "Mussels expanded after starfish removal",
+    "statement": "Mytilus expanded its occupation of attachment space in the starfish-removal experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.starfishRemovalPermitsMusselExpansion",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The removal plot of POP-045 over the observation period reported in the original paper.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "The predicate specifies an increase in cover. It does not claim an inevitable outcome of all predator-removal experiments.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S08",
+        "locator": "p.67, Experimental Procedures and Results",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "ecology"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-047",
+    "title": "A complex predator–prey system showed three oscillation waves",
+    "statement": "The most complex mite arena maintained the predator-prey relation for three successive oscillation waves.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.heterogeneousMiteSystemOscillated",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The complex experimental arena using Eotetranychus sexmaculatus and Typhlodromus occidentalis in the original study.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "The claim concerns a finite number of observed waves and does not establish indefinite stable coexistence.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S09",
+        "locator": "Publisher record, File Information / Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "ecology"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-048",
+    "title": "Multiple oscillations occurred without a completely protected refuge",
+    "statement": "Multiple oscillations occurred without requiring a completely predator-excluding refuge in that experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.oscillationDidNotRequireCompleteRefuge",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The heterogeneous environment and dispersal conditions constructed in the original experiment.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "The claim does not imply that refuges are generally irrelevant. Details of arena structure, movement rates and food placement are not formalized.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S09",
+        "locator": "Publisher record, File Information / Abstract",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "ecology"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-049",
+    "title": "Asterionella prevailed under phosphate limitation",
+    "statement": "Asterionella excluded Cyclotella under high Si:P, phosphate-limited conditions in the reported competition experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.asterionellaWinsPhosphorusLimitation",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "Competition between Asterionella formosa and Cyclotella meneghiniana under the controlled conditions of the study.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "High refers to the supply-ratio regime in the original paper. Thresholds, duration, temperature and dilution rate require further review.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract; pp.342–343 Experimental competitive interactions",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "ecology"
+    ],
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "POP-050",
+    "title": "Cyclotella prevailed under silicate limitation",
+    "statement": "Cyclotella excluded Asterionella under low Si:P, silicate-limited conditions in the reported competition experiment.",
+    "domain": "population",
+    "kind": "empirical_claim",
+    "lean_declaration": "BioLean.Population.cyclotellaWinsSilicateLimitation",
+    "lean_module": "BioLean.Population",
+    "assumptions": [
+      "The two species in POP-049 are compared under a low Si:P supply regime.",
+      "An observation record must match the study identifier and experimental conditions. Compared measurements must use the same units and normalization."
+    ],
+    "limitations": [
+      "The claim is restricted to the experimental range of the original study. It does not directly generalize to all lake conditions or other diatom species.",
+      "Lean checks the type of the conditional observation specification. Measured values have not been instantiated or reanalyzed, and expert review is pending."
+    ],
+    "evidence_status": "source_linked_unreviewed",
+    "source_refs": [
+      {
+        "id": "POP-S10",
+        "locator": "p.338 Abstract; pp.342–343 Experimental competitive interactions",
+        "role": "reported_observation",
+        "note": "A concise paraphrase of an observation reported in the primary paper. The definition specifies conditions on an observation record and does not prove the observation."
+      }
+    ],
+    "explanation": "A review candidate representing a reported result as conditions on an observation record. Reviewers must assess the alignment of study, species, experimental context and comparison direction. No fabricated measurement instances are supplied.",
+    "tags": [
+      "empirical",
+      "ecology"
+    ],
+    "review_status": "unreviewed"
+  }
+]

@@ -1,0 +1,6 @@
+name = "biolean_review"
+version = "0.1.0"
+defaultTargets = ["BioLean"]
+
+[[lean_lib]]
+name = "BioLean"

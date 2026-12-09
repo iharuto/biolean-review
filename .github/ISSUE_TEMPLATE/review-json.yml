@@ -1,0 +1,27 @@
+name: Import a saved review JSON
+description: Paste the complete JSON exported from BioLean Review, including long reviews.
+title: "[Review] JSON import"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the single-review JSON object exported from the site.
+        This form accepts long reviews. A bulk draft-export file cannot be imported directly.
+        This is a public submission attributed to your GitHub account. Submit original review text under CC BY 4.0, as described in CONTRIBUTING.md.
+  - type: dropdown
+    id: review-schema
+    attributes:
+      label: Review schema
+      options:
+        - biolean-review:v1
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: review-payload
+    attributes:
+      label: Review JSON
+      description: Paste the complete exported JSON object, from the opening brace to the closing brace.
+      render: json
+    validations:
+      required: true

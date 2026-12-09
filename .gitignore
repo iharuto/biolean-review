@@ -1,0 +1,11 @@
+.lake/
+dist/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+node_modules/
+*.tar
+*.zip
