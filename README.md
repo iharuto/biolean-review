@@ -2,7 +2,7 @@
 
 A corpus and static review interface for biological model theorems and empirical claim specifications in Lean 4. Each record presents an English statement, assumptions, limitations, Lean code, and references for comparison by human reviewers.
 
-Repository: [iharuto/biolean-review](https://github.com/iharuto/biolean-review). GitHub Pages deployment verification is pending. A published URL should be taken from a successful deployment or the repository's Settings → Pages page.
+**Website:** [https://iharuto.github.io/biolean-review/](https://iharuto.github.io/biolean-review/)
 
 ## Corpus
 
@@ -51,7 +51,7 @@ If `BIOLEAN_TOOLCHAIN_DIR` is set, adjust the `--lake` path accordingly. On othe
 
 ## GitHub configuration
 
-`data/config.json` identifies the repository as `iharuto/biolean-review`. The workflow **Verify Lean and publish corpus** verifies the source, reads structured Issue reviews, builds the site, and is configured to deploy the `main` branch through GitHub Pages. Pull requests run verification without deployment. These instructions describe the workflow configuration, not a completed deployment.
+`data/config.json` identifies the repository as `iharuto/biolean-review`. The workflow **Verify Lean and publish corpus** verifies the source, reads structured Issue reviews, builds the site, and is configured to deploy the `main` branch through GitHub Pages. Pull requests run verification without deployment. The public site is available at [https://iharuto.github.io/biolean-review/](https://iharuto.github.io/biolean-review/).
 
 To use an existing repository, add the source, set `repository` to `owner/repository` in `data/config.json`, and enable Issues, Actions, and GitHub Pages with GitHub Actions as the publishing source. A `null` repository setting disables the GitHub submission link; local reading and draft export still work.
 
